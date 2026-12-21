@@ -15,6 +15,27 @@
 
 <!-- For all browsers -->
 <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+<!-- Dark mode: follows the OS setting unless the visitor picked one with the
+     masthead toggle (stored in localStorage "theme"). Runs before first paint. -->
+<link rel="stylesheet" href="{{ '/assets/css/main-dark.css' | relative_url }}" media="(prefers-color-scheme: dark)" id="theme-dark-css">
+<meta name="color-scheme" content="light dark">
+<script>
+  (function () {
+    var t = null;
+    try { t = localStorage.getItem('theme'); } catch (e) {}
+    var css = document.getElementById('theme-dark-css');
+    if (t === 'dark' || t === 'light') css.media = t === 'dark' ? 'all' : 'not all';
+
+    // Masthead sun/moon button: flip to the other scheme and remember it.
+    document.addEventListener('click', function (e) {
+      if (!e.target.closest || !e.target.closest('.theme__toggle')) return;
+      var dark = css.media === 'all' ||
+        (css.media !== 'not all' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      css.media = dark ? 'not all' : 'all';
+      try { localStorage.setItem('theme', dark ? 'light' : 'dark'); } catch (e) {}
+    });
+  })();
+</script>
 <link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5/css/all.min.css"></noscript>
 

@@ -18,6 +18,11 @@
             </li>
           {%- endfor -%}
         </ul>
+        <button class="theme__toggle" type="button" title="Toggle dark mode">
+          <span class="visually-hidden">Toggle dark mode</span>
+          <i class="fas fa-moon theme__icon--dark" aria-hidden="true"></i>
+          <i class="fas fa-sun theme__icon--light" aria-hidden="true"></i>
+        </button>
         {% if site.search == true %}
         <button class="search__toggle" type="button">
           <span class="visually-hidden">{{ site.data.ui-text[site.locale].search_label | default: "Toggle search" }}</span>

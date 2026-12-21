@@ -1,0 +1,34 @@
+/* ==========================================================================
+   Dark mode: spots where the theme hardcodes white instead of using a variable
+   ========================================================================== */
+
+:root {
+  color-scheme: dark; // native scrollbars, form controls and autofill go dark too
+}
+
+select,
+.screen-reader-shortcut:focus,
+.modal {
+  background-color: $form-background-color;
+  color: $text-color;
+}
+
+.show-modal::before {
+  background-color: rgba(0, 0, 0, 0.75);
+}
+
+/* Cookie banner (osano cookieconsent, styled inline by its own script) */
+.cc-window.cc-banner {
+  background-color: $footer-background-color !important;
+  color: $text-color !important;
+}
+
+/* Masthead toggle shows the sun while dark */
+.theme__toggle .theme__icon--dark { display: none; }
+.theme__toggle .theme__icon--light { display: inline-block; }
+
+/* Brand icons that are near-black (GitHub) vanish on the dark background */
+.social-icons .fa-github,
+.social-icons .fa-github-square {
+  color: $text-color;
+}

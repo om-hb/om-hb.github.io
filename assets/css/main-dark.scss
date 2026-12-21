@@ -1,0 +1,12 @@
+---
+# Dark colour scheme. Loaded after main.css and only applied when it matches
+# (see _includes/head.html), so it overrides the light rules one for one.
+search: false
+---
+
+@charset "utf-8";
+
+@import "skin-dark"; // must come first: the theme's variables are !default
+@import "minimal-mistakes"; // main partials
+@import "theme-toggle"; // dark-mode switch
+@import "dark-fixes"; // the few spots the theme hardcodes light colours

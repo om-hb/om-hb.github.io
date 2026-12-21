@@ -1,0 +1,23 @@
+/* ==========================================================================
+   Dark-mode toggle in the masthead (_includes/masthead.html, _includes/head.html)
+   ========================================================================== */
+
+.theme__toggle {
+  margin-left: 1rem;
+  height: $nav-toggle-height;
+  border: 0;
+  outline: none;
+  color: $primary-color;
+  background-color: transparent;
+  cursor: pointer;
+  transition: 0.2s;
+
+  &:hover { color: $masthead-link-color-hover; }
+  &:focus-visible { outline: 2px solid $focus-color; }
+
+  .no-js & { display: none; } // the switch needs the script in head.html
+}
+
+// The icon shows what a click switches to: moon on light pages, sun on dark ones.
+// (Scoped to the button so it beats Font Awesome's own .fas display rule.)
+.theme__toggle .theme__icon--light { display: none; }

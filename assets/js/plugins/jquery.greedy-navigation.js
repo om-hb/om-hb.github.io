@@ -13,7 +13,7 @@ $(function() {
   var $logo = $('nav.greedy-nav .site-logo');
   var $logoImg = $('nav.greedy-nav .site-logo img');
   var $title = $("nav.greedy-nav .site-title");
-  var $search = $('nav.greedy-nav button.search__toggle');
+  var $search = $('nav.greedy-nav button.search__toggle, nav.greedy-nav button.theme__toggle');
 
   var numOfItems, totalSpace, closingTime, breakWidths;
 
@@ -70,7 +70,7 @@ $(function() {
     availableSpace = /* nav */ $nav.innerWidth()
                    - /* logo */ ($logo.length !== 0 ? $logo.outerWidth(true) : 0)
                    - /* title */ $title.outerWidth(true)
-                   - /* search */ ($search.length !== 0 ? $search.outerWidth(true) : 0)
+                   - /* search + theme */ $search.toArray().reduce(function(w, el) { return w + $(el).outerWidth(true); }, 0)
                    - /* toggle */ (numOfVisibleItems !== breakWidths.length ? $btn.outerWidth(true) : 0);
     requiredSpace = breakWidths[numOfVisibleItems - 1];
 

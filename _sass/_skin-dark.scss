@@ -1,0 +1,43 @@
+/* ==========================================================================
+   Dark skin for olemeyer.de (compiled into assets/css/main-dark.css)
+
+   A neutral counterpart to the default skin: same greys and blue links,
+   just inverted. The stock "dark" skin is teal, which would not match.
+   ========================================================================== */
+
+$gray: #8f979d;
+$dark-gray: mix(#fff, $gray, 40%);
+$darker-gray: mix(#fff, $gray, 60%);
+$light-gray: mix(#000, $gray, 45%);
+$lighter-gray: mix(#000, $gray, 75%);
+
+$background-color: #1b1d20;
+$text-color: #d4d8db;
+$muted-text-color: mix(#000, $text-color, 25%);
+$primary-color: #a3abb1;
+$info-color: #5fb3cf;
+
+$border-color: mix(#fff, $background-color, 14%);
+$code-background-color: mix(#fff, $background-color, 5%);
+$code-background-color-dark: mix(#fff, $background-color, 10%);
+$form-background-color: mix(#fff, $background-color, 6%);
+$footer-background-color: mix(#000, $background-color, 30%);
+$active-color: mix(#fff, $background-color, 12%);
+
+$link-color: $info-color;
+$link-color-hover: mix(#fff, $link-color, 30%);
+$link-color-visited: mix(#000, $link-color, 15%);
+$masthead-link-color: $primary-color;
+$masthead-link-color-hover: #fff;
+$navicon-link-color-hover: mix(#fff, $background-color, 20%);
+
+$yiq-contrasted-dark-default: $background-color;
+$yiq-contrasted-light-default: $text-color;
+
+/* Projects page (_projects.scss) */
+$projects-rule-color: mix(#fff, $background-color, 18%);
+$projects-row-hover: mix(#fff, $background-color, 5%);
+$projects-pressed-bg: $text-color;
+$projects-pressed-text: $background-color;
+$projects-thumb-bg: mix(#fff, $background-color, 7%);
+$projects-thumb-dot: mix(#fff, $background-color, 20%);
