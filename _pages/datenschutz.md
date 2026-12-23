@@ -156,15 +156,13 @@ Weitere Informationen: [Datenschutzerklärung von Formspree](https://formspree.i
 
 ### Kommentarfunktion
 
-Wenn Sie einen Kommentar hinterlassen, verarbeiten wir die von Ihnen eingegebenen Daten: Name, E-Mail-Adresse, Kommentartext und, falls angegeben, Ihre Website. Sie können auch ein Pseudonym benutzen.
+Für Kommentare nutzen wir den Dienst giscus, der die Kommentare in den „GitHub Discussions“ unseres öffentlichen GitHub-Repositorys speichert. Sobald Sie unter einem Beitrag in die Nähe des Kommentarbereichs scrollen, wird dieser von giscus.app geladen. Dabei werden Ihre IP-Adresse und technische Browserdaten an die Server von giscus und, z. B. für Profilbilder, an GitHub (GitHub, Inc., USA) übertragen.
 
-Kommentare werden über die Software Staticman verarbeitet, die wir auf Servern der Fly.io, Inc. (USA) betreiben. Zum Schutz vor Spam werden die Angaben sowie Ihre IP-Adresse und Ihre Browserkennung an den Dienst Akismet übermittelt und dort automatisch geprüft. Anbieter ist die Aut O’Mattic A8C Ireland Ltd., Grand Canal Dock, 25 Herbert Pl, Dublin, D02 AY86, Irland.
+Zum Kommentieren benötigen Sie ein GitHub-Konto und müssen sich darüber anmelden. Ihr Kommentar, Ihr GitHub-Benutzername und Ihr Profilbild sind dann öffentlich auf dieser Website und bei GitHub sichtbar. Damit Sie angemeldet bleiben, speichert giscus Anmeldedaten in Ihrem Browser. Ihre Kommentare können Sie jederzeit selbst bei GitHub bearbeiten oder löschen.
 
-Der Kommentar wird anschließend in einem öffentlich einsehbaren Repository bei GitHub (GitHub, Inc., USA) gespeichert und auf dieser Website veröffentlicht. Öffentlich sind dabei Name, Kommentartext, Zeitpunkt und gegebenenfalls Ihre Website. Ihre E-Mail-Adresse wird nicht im Klartext veröffentlicht, sondern nur als Prüfsumme (MD5-Hash). Anhand dieser Prüfsumme wird beim Anzeigen von Kommentaren ein Profilbild vom Dienst Gravatar (Automattic Inc., USA) geladen. Dabei wird die IP-Adresse der Besucher an Gravatar übertragen.
+Die Verarbeitung erfolgt auf Grundlage unseres berechtigten Interesses am Austausch mit unseren Lesern (Art. 6 Abs. 1 lit. f DSGVO).
 
-Die Verarbeitung erfolgt auf Grundlage unseres berechtigten Interesses am Austausch mit unseren Lesern und am Schutz vor Spam (Art. 6 Abs. 1 lit. f DSGVO). Kommentare bleiben gespeichert, bis Sie deren Löschung verlangen. Schreiben Sie uns dazu über das [Kontaktformular](/contact/).
-
-Weitere Informationen: [Fly.io](https://fly.io/legal/privacy-policy/), [Akismet](https://akismet.com/privacy/), [Gravatar](https://support.gravatar.com/privacy-and-security/data-privacy/), [GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+Weitere Informationen: [Datenschutzerklärung von giscus](https://github.com/giscus/giscus/blob/main/PRIVACY-POLICY.md), [Datenschutzerklärung von GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
 ### Google Analytics
 

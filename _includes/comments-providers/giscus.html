@@ -8,6 +8,18 @@
       return;
     }
 
+    // Follow the site's dark mode (see _includes/head.html), also when it changes later.
+    var darkCss = document.getElementById('theme-dark-css');
+    function theme() {
+      return darkCss && window.matchMedia(darkCss.media).matches ? 'dark' : 'light';
+    }
+    function updateTheme() {
+      var frame = document.querySelector('iframe.giscus-frame');
+      if (frame) frame.contentWindow.postMessage({ giscus: { setConfig: { theme: theme() } } }, 'https://giscus.app');
+    }
+    if (darkCss) new MutationObserver(updateTheme).observe(darkCss, { attributes: true, attributeFilter: ['media'] });
+    window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', updateTheme);
+
     var script = document.createElement('script');
 
     script.setAttribute('src', 'https://giscus.app/client.js');
@@ -20,7 +32,7 @@
     script.setAttribute('data-reactions-enabled', '{{ site.comments.giscus.reactions_enabled | default: 1 }}');
     script.setAttribute('data-emit-metadata', '{{ site.comments.giscus.emit_metadata | default: 0 }}');
     script.setAttribute('data-input-position', '{{ site.comments.giscus.input_position | default: "top" }}');
-    script.setAttribute('data-theme', '{{ site.comments.giscus.theme | default: "light" }}');
+    script.setAttribute('data-theme', theme());
     script.setAttribute('data-lang',  '{{ site.comments.giscus.lang | default: "en" }}');
     {% if site.comments.giscus.lazy %}
     script.setAttribute('data-loading', 'lazy');
