@@ -54,7 +54,7 @@ To create the heatmaps I used Python. For easier handling, I first loaded the *L
 
 <iframe src="/assets/html/2021-11-09-heatmaps-overview/heatmap.html" height="450px" width="100%" style="border:none;"></iframe>
 
-After some fine-tuning on the map design - most notably switching to [Stamen Toner](http://maps.stamen.com/#toner/) map tiles - I exported the maps of our first three dates as images. Using a graphics editor, these were then combined into a final collage, which was subsequently printed and framed. The end result looked something like this: 
+After some fine-tuning on the map design - most notably switching to [Stamen Toner](https://docs.stadiamaps.com/map-styles/stamen-toner/) map tiles - I exported the maps of our first three dates as images. Using a graphics editor, these were then combined into a final collage, which was subsequently printed and framed. The end result looked something like this: 
 
 ![A mockup of the final framed poster.](/assets/images/2021-11-09-heatmaps-overview/banner.jpg "A mockup of the final framed poster.")
 
