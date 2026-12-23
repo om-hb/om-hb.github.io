@@ -34,6 +34,8 @@ $navicon-link-color-hover: mix(#fff, $background-color, 20%);
 $yiq-contrasted-dark-default: $background-color;
 $yiq-contrasted-light-default: $text-color;
 
+$x-color: mix(#fff, $background-color, 18%); // X share button: brand black vanishes on dark
+
 /* Projects page (_projects.scss) */
 $projects-rule-color: mix(#fff, $background-color, 18%);
 $projects-row-hover: mix(#fff, $background-color, 5%);
