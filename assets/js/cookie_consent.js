@@ -23,7 +23,7 @@ window.cookieconsent.initialise({
     "dismiss": "Got it!",
     "allow": "Allow cookies",
     "link": "Learn more",
-    "href": "https://olemeyer.de/impressum/"
+    "href": "https://olemeyer.de/datenschutz/"
   },
   onInitialise: function () {
     applyConsent(this.hasConsented());
