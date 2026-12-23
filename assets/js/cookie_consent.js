@@ -1,5 +1,12 @@
 // Cookie Consent from https://www.osano.com/cookieconsent, see also https://www.ptc-it.de/enabling-cookie-consent-with-jekyll-minimal-mistakes
 
+// Analytics only runs after "Allow cookies". Both functions come from
+// _includes/analytics-providers/google-gtag.html, which only exists in production builds.
+function applyConsent(allowed) {
+  if (allowed && window.loadGAonConsent) loadGAonConsent();
+  if (!allowed && window.stopGA) stopGA();
+}
+
 window.cookieconsent.initialise({
   "palette": {
     "popup": {
@@ -18,36 +25,13 @@ window.cookieconsent.initialise({
     "link": "Learn more",
     "href": "https://olemeyer.de/impressum/"
   },
-  onInitialise: function (status) {
-    var type = this.options.type;
-    var didConsent = this.hasConsented();
-    if (type == 'opt-in' && didConsent) {
-      // enable cookies
-      loadGAonConsent();
-    }
-    if (type == 'opt-out' && !didConsent) {
-      // disable cookies
-    }
+  onInitialise: function () {
+    applyConsent(this.hasConsented());
   },
-  onStatusChange: function(status, chosenBefore) {
-    var type = this.options.type;
-    var didConsent = this.hasConsented();
-    if (type == 'opt-in' && didConsent) {
-      // enable cookies
-      loadGAonConsent();
-    }
-    if (type == 'opt-out' && !didConsent) {
-      // disable cookies
-    }
+  onStatusChange: function () {
+    applyConsent(this.hasConsented());
   },
-  onRevokeChoice: function() {
-    var type = this.options.type;
-    if (type == 'opt-in') {
-      // disable cookies
-    }
-    if (type == 'opt-out') {
-      // enable cookies
-      loadGAonConsent();
-    }
+  onRevokeChoice: function () {
+    applyConsent(false);
   }
 });
